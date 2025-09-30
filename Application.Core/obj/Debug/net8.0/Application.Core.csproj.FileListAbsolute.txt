@@ -1,0 +1,12 @@
+D:\Users\Administrator\source\repos\Application.Core\bin\Debug\net8.0\Application.Core.deps.json
+D:\Users\Administrator\source\repos\Application.Core\bin\Debug\net8.0\Application.Core.dll
+D:\Users\Administrator\source\repos\Application.Core\bin\Debug\net8.0\Application.Core.pdb
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\Application.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\Application.Core.AssemblyInfoInputs.cache
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\Application.Core.AssemblyInfo.cs
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\Application.Core.csproj.CoreCompileInputs.cache
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\Application.Core.sourcelink.json
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\Application.Core.dll
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\refint\Application.Core.dll
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\Application.Core.pdb
+D:\Users\Administrator\source\repos\Application.Core\obj\Debug\net8.0\ref\Application.Core.dll

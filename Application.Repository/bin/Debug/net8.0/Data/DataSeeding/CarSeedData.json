@@ -1,0 +1,181 @@
+[
+  {
+     
+    "Brand": "Toyota",
+    "Model": "Camry",
+    "Year": "2023-01-01",
+    "PricePerDay": 45.99,
+    "IsAvailable": true,
+    "BranchId": 1
+  },
+  {
+    
+    "Brand": "Honda",
+    "Model": "Civic",
+    "Year": "2022-01-01",
+    "PricePerDay": 40.50,
+    "IsAvailable": false,
+    "BranchId": 1
+  },
+  {
+    
+    "Brand": "Ford",
+    "Model": "Mustang",
+    "Year": "2024-01-01",
+    "PricePerDay": 65.00,
+    "IsAvailable": true,
+    "BranchId": 2
+  },
+  {
+    "Brand": "Tesla",
+    "Model": "Model 3",
+    "Year": "2023-01-01",
+    "PricePerDay": 80.00,
+    "IsAvailable": true,
+    "BranchId": 3
+  },
+  {
+    
+    "Brand": "Chevrolet",
+    "Model": "Malibu",
+    "Year": "2022-01-01",
+    "PricePerDay": 42.00,
+    "IsAvailable": false,
+    "BranchId": 4
+  },
+  {
+   
+    "Brand": "BMW",
+    "Model": "3 Series",
+    "Year": "2023-01-01",
+    "PricePerDay": 70.00,
+    "IsAvailable": true,
+    "BranchId": 5
+  },
+  {
+   
+    "Brand": "Mercedes",
+    "Model": "C-Class",
+    "Year": "2024-01-01",
+    "PricePerDay": 75.00,
+    "IsAvailable": true,
+    "BranchId": 6
+  },
+  {
+ 
+    "Brand": "Hyundai",
+    "Model": "Elantra",
+    "Year": "2022-01-01",
+    "PricePerDay": 38.50,
+    "IsAvailable": false,
+    "BranchId": 7
+  },
+  {
+    
+    "Brand": "Volkswagen",
+    "Model": "Jetta",
+    "Year": "2023-01-01",
+    "PricePerDay": 43.00,
+    "IsAvailable": true,
+    "BranchId": 8
+  },
+  {
+   
+    "Brand": "Nissan",
+    "Model": "Altima",
+    "Year": "2022-01-01",
+    "PricePerDay": 41.00,
+    "IsAvailable": true,
+    "BranchId": 9
+  },
+  {
+ 
+    "Brand": "Toyota",
+    "Model": "Corolla",
+    "Year": "2023-01-01",
+    "PricePerDay": 39.99,
+    "IsAvailable": true,
+    "BranchId": 10
+  },
+  {
+    
+    "Brand": "Honda",
+    "Model": "Accord",
+    "Year": "2024-01-01",
+    "PricePerDay": 48.00,
+    "IsAvailable": false,
+    "BranchId": 11
+  },
+  {
+  
+    "Brand": "Ford",
+    "Model": "Fusion",
+    "Year": "2022-01-01",
+    "PricePerDay": 44.00,
+    "IsAvailable": true,
+    "BranchId": 12
+  },
+  {
+    
+    "Brand": "Tesla",
+    "Model": "Model Y",
+    "Year": "2023-01-01",
+    "PricePerDay": 85.00,
+    "IsAvailable": true,
+    "BranchId": 13
+  },
+  {
+ 
+    "Brand": "Chevrolet",
+    "Model": "Equinox",
+    "Year": "2022-01-01",
+    "PricePerDay": 50.00,
+    "IsAvailable": false,
+    "BranchId": 14
+  },
+  {
+    
+    "Brand": "BMW",
+    "Model": "X3",
+    "Year": "2023-01-01",
+    "PricePerDay": 72.00,
+    "IsAvailable": true,
+    "BranchId": 15
+  },
+  {
+   
+    "Brand": "Mercedes",
+    "Model": "GLC",
+    "Year": "2024-01-01",
+    "PricePerDay": 78.00,
+    "IsAvailable": true,
+    "BranchId": 16
+  },
+  {
+    
+    "Brand": "Hyundai",
+    "Model": "Tucson",
+    "Year": "2022-01-01",
+    "PricePerDay": 46.00,
+    "IsAvailable": false,
+    "BranchId": 17
+  },
+  {
+    
+    "Brand": "Volkswagen",
+    "Model": "Tiguan",
+    "Year": "2023-01-01",
+    "PricePerDay": 49.00,
+    "IsAvailable": true,
+    "BranchId": 18
+  },
+  {
+
+    "Brand": "Nissan",
+    "Model": "Rogue",
+    "Year": "2022-01-01",
+    "PricePerDay": 47.00,
+    "IsAvailable": true,
+    "BranchId": 19
+  }
+]

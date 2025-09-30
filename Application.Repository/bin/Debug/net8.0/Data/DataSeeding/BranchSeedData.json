@@ -1,0 +1,162 @@
+[
+  {
+    
+    "Name": "Downtown Manhattan",
+    "City": "New York",
+    "Address": "123 Main St, New York, NY 10001",
+    "PhoneNumber": "+1-212-555-0101",
+    "OpeningHours": "Mon-Fri: 8AM-6PM, Sat: 9AM-4PM"
+  },
+  {
+   
+    "Name": "Brooklyn Hub",
+    "City": "New York",
+    "Address": "456 Atlantic Ave, Brooklyn, NY 11217",
+    "PhoneNumber": "+1-718-555-0202",
+    "OpeningHours": "Mon-Sat: 7AM-7PM"
+  },
+  {
+  
+    "Name": "Queens Center",
+    "City": "New York",
+    "Address": "789 Queens Blvd, Queens, NY 11373",
+    "PhoneNumber": "+1-347-555-0303",
+    "OpeningHours": "Mon-Fri: 8AM-5PM, Sat: 10AM-3PM"
+  },
+  {
+   
+    "Name": "Bronx Station",
+    "City": "New York",
+    "Address": "101 Grand Concourse, Bronx, NY 10451",
+    "PhoneNumber": "+1-718-555-0404",
+    "OpeningHours": "Mon-Fri: 9AM-5PM"
+  },
+  {
+    
+    "Name": "Staten Island",
+    "City": "New York",
+    "Address": "321 Victory Blvd, Staten Island, NY 10301",
+    "PhoneNumber": "+1-718-555-0505",
+    "OpeningHours": "Mon-Sat: 8AM-6PM"
+  },
+  {
+   
+    "Name": "Hollywood Branch",
+    "City": "Los Angeles",
+    "Address": "654 Hollywood Blvd, Los Angeles, CA 90028",
+    "PhoneNumber": "+1-323-555-0606",
+    "OpeningHours": "Mon-Fri: 8AM-7PM, Sat: 9AM-5PM"
+  },
+  {
+  
+    "Name": "Santa Monica",
+    "City": "Los Angeles",
+    "Address": "123 Ocean Ave, Santa Monica, CA 90401",
+    "PhoneNumber": "+1-310-555-0707",
+    "OpeningHours": "Mon-Sat: 7AM-6PM"
+  },
+  {
+ 
+    "Name": "Downtown Chicago",
+    "City": "Chicago",
+    "Address": "456 Michigan Ave, Chicago, IL 60601",
+    "PhoneNumber": "+1-312-555-0808",
+    "OpeningHours": "Mon-Fri: 8AM-6PM"
+  },
+  {
+   
+    "Name": "Lincoln Park",
+    "City": "Chicago",
+    "Address": "789 Clark St, Chicago, IL 60614",
+    "PhoneNumber": "+1-773-555-0909",
+    "OpeningHours": "Mon-Sat: 8AM-5PM"
+  },
+  {
+   
+    "Name": "Miami Beach",
+    "City": "Miami",
+    "Address": "101 Ocean Dr, Miami Beach, FL 33139",
+    "PhoneNumber": "+1-305-555-1010",
+    "OpeningHours": "Mon-Fri: 9AM-6PM, Sat: 10AM-4PM"
+  },
+  {
+    
+    "Name": "Downtown Miami",
+    "City": "Miami",
+    "Address": "321 Brickell Ave, Miami, FL 33131",
+    "PhoneNumber": "+1-305-555-1111",
+    "OpeningHours": "Mon-Sat: 8AM-7PM"
+  },
+  {
+    
+    "Name": "Houston Central",
+    "City": "Houston",
+    "Address": "123 Main St, Houston, TX 77002",
+    "PhoneNumber": "+1-713-555-1212",
+    "OpeningHours": "Mon-Fri: 8AM-6PM"
+  },
+  {
+
+    "Name": "Galleria Branch",
+    "City": "Houston",
+    "Address": "456 Westheimer Rd, Houston, TX 77056",
+    "PhoneNumber": "+1-713-555-1313",
+    "OpeningHours": "Mon-Sat: 7AM-6PM"
+  },
+  {
+
+    "Name": "Downtown Seattle",
+    "City": "Seattle",
+    "Address": "789 Pine St, Seattle, WA 98101",
+    "PhoneNumber": "+1-206-555-1414",
+    "OpeningHours": "Mon-Fri: 8AM-5PM"
+  },
+  {
+   
+    "Name": "Capitol Hill",
+    "City": "Seattle",
+    "Address": "101 Broadway, Seattle, WA 98122",
+    "PhoneNumber": "+1-206-555-1515",
+    "OpeningHours": "Mon-Sat: 9AM-5PM"
+  },
+  {
+   
+    "Name": "Phoenix Central",
+    "City": "Phoenix",
+    "Address": "321 Central Ave, Phoenix, AZ 85004",
+    "PhoneNumber": "+1-602-555-1616",
+    "OpeningHours": "Mon-Fri: 8AM-6PM"
+  },
+  {
+    
+    "Name": "Scottsdale Branch",
+    "City": "Phoenix",
+    "Address": "456 Scottsdale Rd, Scottsdale, AZ 85251",
+    "PhoneNumber": "+1-480-555-1717",
+    "OpeningHours": "Mon-Sat: 7AM-7PM"
+  },
+  {
+  
+    "Name": "Denver Downtown",
+    "City": "Denver",
+    "Address": "123 16th St, Denver, CO 80202",
+    "PhoneNumber": "+1-303-555-1818",
+    "OpeningHours": "Mon-Fri: 8AM-6PM"
+  },
+  {
+    
+    "Name": "Cherry Creek",
+    "City": "Denver",
+    "Address": "456 Cherry Creek Dr, Denver, CO 80206",
+    "PhoneNumber": "+1-303-555-1919",
+    "OpeningHours": "Mon-Sat: 8AM-5PM"
+  },
+  {
+   
+    "Name": "San Francisco Central",
+    "City": "San Francisco",
+    "Address": "789 Market St, San Francisco, CA 94103",
+    "PhoneNumber": "+1-415-555-2020",
+    "OpeningHours": "Mon-Fri: 9AM-6PM, Sat: 10AM-4PM"
+  }
+]
