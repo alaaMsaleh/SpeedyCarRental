@@ -9,6 +9,10 @@ using Microsoft.Extensions.Options;
 using SpeedyCarRental.Errors;
 using Application.Repository.IdentityDbCOntext;
 using System;
+using Application.Core.Services.Contract;
+using Application.Service.AuthServices;
+using Application.Core.Entities.IdentityEntity;
+using Microsoft.AspNetCore.Identity;
 
 namespace SpeedyCarRental
 {
@@ -33,25 +37,31 @@ namespace SpeedyCarRental
             builder.Services.AddDbContext<ApplicationIdentity>(options =>
             options.UseSqlServer(builder.Configuration.GetConnectionString("Identity")));
             builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenricRepository<>));
-            builder.Services.Configure<ApiBehaviorOptions>(options => options.InvalidModelStateResponseFactory = (actionContext) =>
-            {
-                var Error = actionContext.ModelState
-                .Where(P=>P.Value.Errors.Count()>0)
-                .SelectMany(P=>P.Value.Errors)
-                .Select(E=>E.ErrorMessage)
-                .ToList();
+            //Allow Di To Identity
+            builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
+                .AddEntityFrameworkStores<ApplicationIdentity>()
+                .AddDefaultTokenProviders();
+            builder.Services.AddScoped(typeof(IAuthServices), typeof(AuthServices));
+            //builder.Services.Configure<ApiBehaviorOptions>(options => options.InvalidModelStateResponseFactory = (actionContext) =>
+            //{
+            //    var Error = actionContext.ModelState
+            //    .Where(P=>P.Value.Errors.Count()>0)
+            //    .SelectMany(P=>P.Value.Errors)
+            //    .Select(E=>E.ErrorMessage)
+            //    .ToList();
 
-                var responce = new ApiValidationResponceError()
-                {
-                    Message = Error
-                };
+            //    var responce = new ApiValidationResponceError()
+            //    {
+            //        Message = Error
+            //    };
 
-                return new BadRequestObjectResult(responce);
-            });
+            //    return new BadRequestObjectResult(responce);
+            //});
             #endregion
-
+            //Auto Update-DataBase
             var app = builder.Build();
 
+       
             //To Add mnual Scoped 
             using var scoped = app.Services.CreateScope(); //>= crate new sperated Servies  branch
 
@@ -62,8 +72,12 @@ namespace SpeedyCarRental
             try
             {
                 var dbcontext = services.GetRequiredService<AppDbContext>();
+                var Identity = services.GetRequiredService<ApplicationIdentity>();
                 await dbcontext.Database.MigrateAsync();
+                await Identity.Database.MigrateAsync();
                 await ApplicationDbSeeding.SeedAsync(dbcontext);
+               
+
 
             }
             catch (Exception exc)

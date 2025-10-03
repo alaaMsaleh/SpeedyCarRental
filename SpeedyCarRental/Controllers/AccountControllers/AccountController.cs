@@ -1,4 +1,5 @@
 ﻿using Application.Core.Entities.IdentityEntity;
+using Application.Core.Services.Contract;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
@@ -13,20 +14,22 @@ namespace SpeedyCarRental.Controllers.AccountControllers
         //create Fileld
         private readonly SignInManager<ApplicationUser> _sigInManager;
         private readonly UserManager<ApplicationUser> _userManager;
-       
+        private readonly IAuthServices _authServices;
 
         public AccountController(
             SignInManager<ApplicationUser> sigInManager,
-            UserManager<ApplicationUser> userManager)
+            UserManager<ApplicationUser> userManager,
+           
+            IAuthServices authServices)
         {
             _sigInManager = sigInManager;
             _userManager = userManager;
-          
+            _authServices = authServices;
         }
         //LogiApis
         [HttpPost("Login")]
 
-        public async Task<ActionResult<LoginRespnseDto>> Login (UserDto user)
+        public async Task<ActionResult<UserDTO>> Login (LoginDTo user)
         {
             //User Email + Password
             if(ModelState.IsValid)
@@ -38,20 +41,46 @@ namespace SpeedyCarRental.Controllers.AccountControllers
             var Reult = await _sigInManager.CheckPasswordSignInAsync(UserEmail, user.Password, false);
             if(!Reult.Succeeded) return Unauthorized(new ApiResponceError(401));
 
-             
-            
-
-            return Ok(new LoginRespnseDto
+            return Ok(new UserDTO
             {
-               Token = "",
+                Token = await _authServices.CreateTokenAsync(UserEmail, _userManager),
                 DisplayName = UserEmail.DisplayName,
                 Email = UserEmail.Email
-
-
-            }
-                );
+            });
         }
 
+
+
+
+       //Sigin EndPoint
+
+        [HttpPost("Register")]
+        public async Task<ActionResult<UserDTO>> Register (RegisterDTO user)
+        {
+            if (!ModelState.IsValid) return BadRequest(new ApiResponceError(400));
+
+            var User = new ApplicationUser()
+            {
+                DisplayName =user.DisplayName,
+                PhoneNumber = user.Phone,
+                Email=user.Email,
+                UserName = user.Email.Split("@")[0]
+            };
+
+            var Result = await _userManager.CreateAsync(User, user.Password);
+            if (!Result.Succeeded) return BadRequest(new ApiValidationResponceError()
+            {
+                 Message = Result.Errors.Select(E=>E.Description).ToArray()
+            });
+
+            return Ok(new UserDTO()
+            {
+                DisplayName = user.DisplayName,
+                Email = user.Email,
+                Token = await _authServices.CreateTokenAsync(User, _userManager)
+
+            });
+        }
     }
     }
 

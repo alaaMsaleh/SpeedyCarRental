@@ -10,3 +10,7 @@ D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\o
 D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\obj\Debug\net9.0\refint\Application.Service.dll
 D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\obj\Debug\net9.0\Application.Service.pdb
 D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\obj\Debug\net9.0\ref\Application.Service.dll
+D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\obj\Debug\net9.0\Application.Service.csproj.AssemblyReference.cache
+D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\bin\Debug\net9.0\Application.Core.dll
+D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\bin\Debug\net9.0\Application.Core.pdb
+D:\Users\Administrator\source\repos\SpeedyCarRentalProject\Application.Service\obj\Debug\net9.0\Applicat.4A2B0D53.Up2Date
