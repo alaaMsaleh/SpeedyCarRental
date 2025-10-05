@@ -1,18 +1,20 @@
-
+using Application.Core.Entities.IdentityEntity;
 using Application.Core.IRepositories.Interfaces;
+using Application.Core.Services.Contract;
 using Application.Repository.Data.DataSeeding;
 using Application.Repository.DBContext;
+using Application.Repository.IdentityDbCOntext;
 using Application.Repository.Repositories;
+using Application.Service.AuthServices;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
+using Microsoft.IdentityModel.Tokens;
 using SpeedyCarRental.Errors;
-using Application.Repository.IdentityDbCOntext;
 using System;
-using Application.Core.Services.Contract;
-using Application.Service.AuthServices;
-using Application.Core.Entities.IdentityEntity;
-using Microsoft.AspNetCore.Identity;
+using System.Text;
 
 namespace SpeedyCarRental
 {
@@ -42,6 +44,30 @@ namespace SpeedyCarRental
                 .AddEntityFrameworkStores<ApplicationIdentity>()
                 .AddDefaultTokenProviders();
             builder.Services.AddScoped(typeof(IAuthServices), typeof(AuthServices));
+
+            builder.Services.AddAuthentication(option =>
+            {
+                option.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+                option.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+            })
+                .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =>
+                {
+                    options.TokenValidationParameters = new TokenValidationParameters()
+                    {
+                        //validation aud send with token == aud at services wrie at appsetting Bearer
+                        ValidAudience = builder.Configuration["JWT:ValiedAudience"],
+                        ValidateIssuer = true,
+                        ValidateLifetime = true,
+                        ValidIssuer = builder.Configuration["JWT:ValidIssuer"],
+                        ValidateIssuerSigningKey = true,
+                        IssuerSigningKey=new SymmetricSecurityKey(Encoding.UTF8.GetBytes(builder.Configuration["JWT:AuthKey"] ?? string.Empty)),
+                        ClockSkew =TimeSpan.Zero
+               };
+                });
+
+
+
+
             //builder.Services.Configure<ApiBehaviorOptions>(options => options.InvalidModelStateResponseFactory = (actionContext) =>
             //{
             //    var Error = actionContext.ModelState
